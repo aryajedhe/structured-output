@@ -1,0 +1,13 @@
+# Structured Output
+
+This script turns a student's message into validated JSON.
+
+- **Schema:** a Pydantic model defines the allowed fields and values.
+- **Validation:** any reply that doesn't match is rejected.
+- **Repair and retry:** errors are sent back to the model, and failed calls are tried again, up to 3 attempts in total.
+
+## Run
+    pip install -r requirements.txt
+    python main.py
+
+Without a `GEMINI_API_KEY`, it runs in demo mode with simulated replies.
